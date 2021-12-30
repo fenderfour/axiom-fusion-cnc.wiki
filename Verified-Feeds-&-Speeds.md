@@ -5,6 +5,8 @@ My spindle speeds are approximate. The i2R has a VFD spindle that can be tough t
 
 Be careful when using roughing bits longer than 2.5" total length (Whiteside RD2100). The increased length can increase tool deflection and cause more chatter and even tool breakage. 
 
+The wood section refers to Janka hardness. Check out [The Wood Database](https://www.wood-database.com/) for more information
+
 # Wood
 ## 2000 < Janka Hardness < 3000
 Really hard wood (Ebony, ipe, hard maple, etc...)
